@@ -1,0 +1,48 @@
+{
+  "format": "webrix-modpack",
+  "version": 1,
+  "name": "user",
+  "appVersion": "3.5.5",
+  "createdAt": "2026-12-12T11:46:46.625Z",
+  "checksum": "b3096294bc0e66ff97937135a8275de54f0f500975b2c911b5f0f81fe28059ce",
+  "data": {
+    "settings": {
+      "theme": "dark",
+      "accent": "#10a37f",
+      "language": "tr",
+      "uiStyle": "wq",
+      "aiRail": false,
+      "searchEngine": "google",
+      "wallpaper": {
+        "source": "picsum"
+      },
+      "accessibility": {
+        "fontScale": 1,
+        "highContrast": false,
+        "reduceMotion": false
+      }
+    },
+    "shortcuts": [
+      {
+        "name": "Bing",
+        "url": "https://www.bing.com/",
+        "color": "#008373"
+      },
+      {
+        "name": "Azure",
+        "url": "https://azure.microsoft.com/",
+        "color": "#0078d4"
+      },
+      {
+        "name": "Xbox",
+        "url": "https://www.xbox.com/",
+        "color": "#107c10"
+      },
+      {
+        "name": "MSN",
+        "url": "https://www.msn.com/",
+        "color": "#014a86"
+      }
+    ]
+  }
+}
